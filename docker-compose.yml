@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+
+  xeyes:
+    image: my-xeyes
+
+  galculator:
+    image: my-galculator
+
+  java-gui:
+    image: my-java-gui
